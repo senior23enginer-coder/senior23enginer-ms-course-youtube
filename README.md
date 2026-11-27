@@ -102,6 +102,19 @@ Invoices
 
     curl -X GET http://localhost:8080/invoices/1 -H 'Accept: application/json' | jq '.'
 
+## Ficha del proyecto
 
+Ejercicios de un curso de microservicios con Spring Boot y Spring Cloud, organizados con Gradle.
 
+### Contenido
 
+- [shopping-service](./shopping-service), [product-service](./product-service), [customer-service](./customer-service), [demo01](./demo01), [build.gradle](./build.gradle), [demo01/build.gradle](./demo01/build.gradle), [admin-service/build.gradle](./admin-service/build.gradle), [config-service/build.gradle](./config-service/build.gradle), [gateway-service/build.gradle](./gateway-service/build.gradle).
+
+### Uso
+
+Consulta [build.gradle](./build.gradle) para conocer el entorno Java, los plugins y las tareas Gradle del proyecto.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/senior23enginer/ms-course-youtube)
+- [Proyecto del que deriva](https://github.com/digitallab-academy/ms-course-youtube)
